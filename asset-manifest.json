@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/poke-registro/static/css/main.313d921a.css",
+    "main.js": "/poke-registro/static/js/main.54159b66.js",
+    "index.html": "/poke-registro/index.html",
+    "main.313d921a.css.map": "/poke-registro/static/css/main.313d921a.css.map",
+    "main.54159b66.js.map": "/poke-registro/static/js/main.54159b66.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.313d921a.css",
+    "static/js/main.54159b66.js"
+  ]
+}
